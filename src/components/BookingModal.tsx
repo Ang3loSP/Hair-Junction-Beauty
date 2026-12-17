@@ -68,7 +68,7 @@ export default function BookingModal({ isOpen, onClose, preselectService }: Book
 
   return (
     <div
-      className="fixed inset-0 z-50 items-center justify-center p-4 bg-charcoal/70 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/70 backdrop-blur-sm"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -76,7 +76,7 @@ export default function BookingModal({ isOpen, onClose, preselectService }: Book
     >
       <div
         ref={modalRef}
-        className="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-stone-200 relative"
+        className="w-full max-w-md mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-stone-200 relative"
         onClick={(e) => e.stopPropagation()}
       >
         <button

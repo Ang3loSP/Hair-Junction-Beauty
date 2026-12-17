@@ -100,14 +100,14 @@ export default function Gallery({ onBookAppointment }: GalleryProps) {
 
       {lightboxOpen && currentItem && (
         <div
-          className="fixed inset-0 z-50 items-center justify-center p-4 bg-charcoal/90 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/90 backdrop-blur-sm"
           onClick={closeLightbox}
           role="dialog"
           aria-modal="true"
           aria-label="Enlarged gallery photo"
         >
           <div
-            className="max-w-3xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl"
+            className="w-full max-w-3xl mx-auto bg-white rounded-3xl overflow-hidden shadow-2xl relative"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="relative bg-black max-h-[75vh] flex items-center justify-center">
