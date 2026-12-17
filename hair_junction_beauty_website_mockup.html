@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hair Junction & Beauty | Unisex Hair & Beauty Salon in Springs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF7F2',
+            creamDark: '#F2ECE1',
+            gold: '#B8863B',
+            goldDark: '#9A6D2B',
+            charcoal: '#1F1C1A',
+            muted: '#5C5852',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #1F1C1A;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .font-serif-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D6CBB8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B8863B;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/30 selection:text-charcoal">
+
+  <!-- Hidden SVG Template for Crisp Official Circular Crest Logo ("HAIR JUNCTION • EST. 2009") -->
+  <template id="hjCrestTemplate">
+    <svg viewBox="0 0 200 200" class="w-full h-full block" role="img" aria-label="Hair Junction & Beauty Est. 2009 Logo">
+      <defs>
+        <path id="hjTopArc" d="M 32,100 A 68,68 0 1,1 168,100" />
+        <path id="hjBottomArc" d="M 24,106 A 76,76 0 0,0 176,106" />
+      </defs>
+      <!-- Outer Black Badge & Subtle Inner Ring -->
+      <circle cx="100" cy="100" r="98" fill="#111111" />
+      <circle cx="100" cy="100" r="93" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.22" />
+
+      <!-- Top Curved Text: HAIR -->
+      <text fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="800" font-size="25" letter-spacing="4">
+        <textPath href="#hjTopArc" startOffset="50%" text-anchor="middle">HAIR</textPath>
+      </text>
+
+      <!-- Left Heritage Stamp: EST. -->
+      <line x1="12" y1="88" x2="46" y2="88" stroke="#FFFFFF" stroke-width="2" />
+      <text x="29" y="104" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="800" font-size="13" letter-spacing="1" text-anchor="middle">EST.</text>
+      <line x1="12" y1="111" x2="46" y2="111" stroke="#FFFFFF" stroke-width="2" />
+
+      <!-- Right Heritage Stamp: 2009 -->
+      <line x1="154" y1="88" x2="188" y2="88" stroke="#FFFFFF" stroke-width="2" />
+      <text x="171" y="104" fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="800" font-size="13" letter-spacing="0.5" text-anchor="middle">2009</text>
+      <line x1="154" y1="111" x2="188" y2="111" stroke="#FFFFFF" stroke-width="2" />
+
+      <!-- Center Emblem: Flowing Hair Silhouette + Styling Scissors -->
+      <g fill="#FFFFFF">
+        <!-- Flowing Hair Waves & Profile -->
+        <path d="M92,52 C108,49 124,59 127,76 C130,90 123,102 128,116 C131,126 125,137 114,142 C119,133 119,122 114,113 C109,103 113,92 108,82 C104,74 95,70 86,73 C81,75 77,80 73,77 C68,73 69,62 76,56 C81,52 87,52 92,52 Z" />
+        <path d="M106,64 C118,67 124,80 120,93 C117,102 121,112 118,122 C116,129 110,134 103,136 C108,129 109,120 106,112 C103,103 106,93 102,84 C99,77 93,73 87,72 C93,66 100,63 106,64 Z" opacity="0.9" />
+        <path d="M74,64 C68,70 68,81 75,85 C80,88 86,84 90,79 C84,79 78,74 79,67 C79,65 80,63 81,62 C78,62 76,63 74,64 Z" />
+
+        <!-- Open Styling Scissors -->
+        <g transform="translate(88, 102) rotate(-24)">
+          <!-- Blades -->
+          <path d="M-2,-46 L2,-46 L3,6 L-3,6 Z" />
+          <path d="M-1,-44 L4,-44 L1,6 L-4,6 Z" transform="rotate(24 0 0)" />
+          <!-- Pivot Screw -->
+          <circle cx="0" cy="0" r="2.2" fill="#111111" />
+          <!-- Shanks & Finger Rings -->
+          <rect x="-5.5" y="5" width="3.5" height="17" rx="1.5" transform="rotate(14 -4 5)" />
+          <rect x="2" y="5" width="3.5" height="17" rx="1.5" transform="rotate(-14 4 5)" />
+          <circle cx="-8.5" cy="27" r="7.5" fill="none" stroke="#FFFFFF" stroke-width="3.2" />
+          <circle cx="8.5" cy="27" r="7.5" fill="none" stroke="#FFFFFF" stroke-width="3.2" />
+        </g>
+      </g>
+
+      <!-- Bottom Curved Text: JUNCTION -->
+      <text fill="#FFFFFF" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="2.5">
+        <textPath href="#hjBottomArc" startOffset="50%" text-anchor="middle">JUNCTION</textPath>
+      </text>
+    </svg>
+  </template>
+
+  <!-- Hidden File Input for Swapping Official PNG Logo During Live Pitch -->
+  <input type="file" id="hiddenLogoInput" accept="image/*" class="hidden" onchange="handleLogoUpload(event)" />
+
+  <!-- Top Demo Bar for Pitching -->
+  <div class="bg-charcoal text-cream text-xs py-2.5 px-4 text-center flex flex-wrap items-center justify-center gap-2 sm:gap-4 border-b border-white/10">
+    <span class="inline-flex items-center gap-1.5 font-medium">
+      <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+      Interactive Salon Website Concept
+    </span>
+    <span class="hidden sm:inline text-white/40">|</span>
+    <button
+      onclick="togglePhotoSwapMode()"
+      class="underline decoration-gold text-gold hover:text-white font-semibold transition-colors"
+    >
+      Toggle "Preview with Your Own Salon Photos"
+    </button>
+  </div>
+
+  <!-- 1. Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-stone-200/80 transition-all">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo with Official Circular Crest (44px) -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div
+            data-hj-logo-slot
+            class="w-11 h-11 rounded-full overflow-hidden bg-[#111111] ring-2 ring-charcoal/15 shadow-sm shrink-0 group-hover:scale-105 transition-transform"
+          ></div>
+          <div>
+            <span class="block font-serif-display font-bold text-base sm:text-lg tracking-wide text-charcoal leading-tight">
+              Hair Junction <span class="text-gold italic font-medium">&amp;</span> Beauty
+            </span>
+            <span class="block text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
+              Est. 2009 &bull; Springsgate
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-charcoal/80">
+          <a href="#services" class="hover:text-gold transition-colors">Services (15)</a>
+          <a href="#gallery" class="hover:text-gold transition-colors">Gallery</a>
+          <a href="#reviews" class="hover:text-gold transition-colors">Reviews</a>
+          <a href="#location" class="hover:text-gold transition-colors">Hours &amp; Location</a>
+        </nav>
+
+        <!-- Status Badge + Primary CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <span id="navStatusBadge" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 border border-emerald-200">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+            Checking...
+          </span>
+
+          <button
+            onclick="openBookingModal()"
+            class="bg-gold hover:bg-goldDark text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full shadow-sm hover:shadow transition-all active:scale-95"
+          >
+            Book Appointment
+          </button>
+          <button
+            id="mobileMenuBtn"
+            aria-label="Toggle Menu"
+            onclick="toggleMobileMenu()"
+            class="lg:hidden p-2.5 rounded-xl border border-stone-200 bg-white text-charcoal hover:bg-stone-50"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-2 border-t border-stone-200/70 space-y-1">
+        <div class="px-3 py-2 flex items-center justify-between">
+          <span class="text-xs font-semibold text-muted">Current Status:</span>
+          <span id="mobileStatusBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+            Checking...
+          </span>
+        </div>
+        <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Services &amp; Menu (All 15)</a>
+        <a href="#gallery" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Our Work &amp; Gallery</a>
+        <a href="#reviews" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Google Reviews (4.3 ★)</a>
+        <a href="#location" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-white">Hours &amp; Springsgate Map</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section class="relative overflow-hidden pt-8 pb-16 sm:pt-14 sm:pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Heritage & Trust Strip -->
+          <div class="inline-flex flex-wrap items-center gap-2 bg-white border border-stone-200/90 px-3.5 py-1.5 rounded-full text-xs font-medium text-charcoal shadow-sm">
+            <span class="inline-flex items-center gap-1.5 font-bold text-charcoal">
+              <span class="w-2 h-2 rounded-full bg-charcoal"></span>
+              Established 2009 &bull; 17+ Years in Springs
+            </span>
+            <span class="text-stone-300">&bull;</span>
+            <span class="inline-flex items-center gap-1 font-semibold text-amber-600">
+              Google 4.3 ★
+            </span>
+            <span class="text-muted">(31 Reviews)</span>
+            <span class="text-stone-300 hidden sm:inline">&bull;</span>
+            <span class="text-muted hidden sm:inline">Unisex Salon</span>
+          </div>
+
+          <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal tracking-tight leading-[1.12]">
+            Hair Junction <span class="text-gold italic font-medium">&amp;</span> Beauty
+          </h1>
+
+          <p class="text-base sm:text-lg font-semibold text-goldDark tracking-wide">
+            Unisex Hair &amp; Beauty Salon &bull; Springsgate Shopping Centre
+          </p>
+
+          <p class="text-base sm:text-lg text-muted max-w-xl leading-relaxed">
+            Serving Geduld and Springs since 2009—offering precision cuts, blow waves, colouring, highlights, extensions, perms, restorative treatments, manicures, and pedicures.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <button
+              onclick="openBookingModal()"
+              class="inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-goldDark text-white font-semibold px-7 py-4 rounded-full shadow-md hover:shadow-lg transition-all text-base"
+            >
+              <!-- WhatsApp Icon -->
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              Book via WhatsApp
+            </button>
+
+            <a
+              href="tel:0113623302"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-stone-50 text-charcoal border border-stone-300 font-semibold px-7 py-4 rounded-full transition-all text-base"
+            >
+              <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              Call 011 362 3302
+            </a>
+          </div>
+
+          <!-- Quick Info Strip -->
+          <div class="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-stone-200/80 text-sm">
+            <div>
+              <span class="block text-xs uppercase tracking-wider text-muted">Location</span>
+              <span class="font-semibold text-charcoal">Shop 13, Springsgate</span>
+            </div>
+            <div>
+              <span class="block text-xs uppercase tracking-wider text-muted">Payments</span>
+              <span class="font-semibold text-charcoal">Card &amp; NFC Tap-to-Pay</span>
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+              <span class="block text-xs uppercase tracking-wider text-muted">Today's Hours</span>
+              <span id="heroHoursText" class="font-semibold text-charcoal">8:30 AM – 5:30 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Image Card (Supports Live Photo Swap + Official Crest Medallion) -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-stone-200 aspect-[4/5] max-h-[540px] mx-auto group">
+            <img
+              id="heroMainImg"
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85"
+              onerror="this.src='https://placehold.co/800x1000/EFE8DC/1F1C1A?text=Hair+Junction+%26+Beauty'"
+              alt="Modern hair styling station at Hair Junction & Beauty"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent pointer-events-none"></div>
+
+            <!-- Official Circular Crest Medallion (Top Left of Hero Card) -->
+            <div
+              data-hj-logo-slot
+              class="absolute top-4 left-4 w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden bg-[#111111] border-2 border-white shadow-xl pointer-events-none"
+            ></div>
+
+            <!-- Hero Photo Replace Button (Visible in Swap Mode) -->
+            <button
+              id="heroReplaceBtn"
+              onclick="triggerHeroPhotoUpload()"
+              class="hidden absolute top-4 right-4 bg-gold hover:bg-goldDark text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-lg flex items-center gap-1.5 z-10 transition-transform active:scale-95"
+            >
+              📷 Replace Hero Photo
+            </button>
+
+            <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md rounded-2xl p-4 shadow-lg flex items-center justify-between gap-3">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-gold">Shop 13 &bull; Springsgate</p>
+                <p class="text-sm font-bold text-charcoal">Cnr. Paul Kruger Rd &amp; Connaught Ave</p>
+              </div>
+              <a href="#location" class="shrink-0 w-10 h-10 rounded-full bg-cream flex items-center justify-center text-charcoal hover:bg-gold hover:text-white transition-colors" title="View Map">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Complete 15-Service Menu with Category Tabs & Live Search -->
+  <section id="services" class="py-16 sm:py-24 bg-white border-y border-stone-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold">Full Salon Menu</span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-charcoal mt-2">
+          Our Hair &amp; Beauty Services
+        </h2>
+        <p class="text-muted mt-3 text-sm sm:text-base">
+          Browse all 15 of our listed salon services below. Tap <strong>"Book This"</strong> on any service to request a quote or reserve your appointment via WhatsApp.
+        </p>
+      </div>
+
+      <!-- Search Input + Category Filter Tabs -->
+      <div class="space-y-5 mb-10">
+        <!-- Search Bar -->
+        <div class="max-w-md mx-auto relative">
+          <span class="absolute inset-y-0 left-4 flex items-center text-muted pointer-events-none">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </span>
+          <input
+            type="text"
+            id="serviceSearchInput"
+            oninput="handleServiceSearch()"
+            placeholder="Search services (e.g. Highlights, Blow Waves, Pedicure)..."
+            class="w-full pl-11 pr-10 py-3 rounded-full bg-cream/80 border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+          />
+          <button
+            id="clearSearchBtn"
+            onclick="clearServiceSearch()"
+            class="hidden absolute inset-y-0 right-3.5 items-center text-xs font-bold text-muted hover:text-charcoal"
+          >
+            ✕
+          </button>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2" id="serviceTabs">
+          <button onclick="filterServices('all')" data-cat="all" class="service-tab active px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-charcoal text-white shadow-sm">
+            All Services (15)
+          </button>
+          <button onclick="filterServices('cuts-styling')" data-cat="cuts-styling" class="service-tab px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-cream text-charcoal hover:bg-creamDark">
+            Cuts &amp; Styling (6)
+          </button>
+          <button onclick="filterServices('colour-extensions')" data-cat="colour-extensions" class="service-tab px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-cream text-charcoal hover:bg-creamDark">
+            Colour &amp; Extensions (3)
+          </button>
+          <button onclick="filterServices('treatments-perms')" data-cat="treatments-perms" class="service-tab px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-cream text-charcoal hover:bg-creamDark">
+            Hair Treatments &amp; Perms (4)
+          </button>
+          <button onclick="filterServices('nails-beauty')" data-cat="nails-beauty" class="service-tab px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-cream text-charcoal hover:bg-creamDark">
+            Nails &amp; Beauty (2)
+          </button>
+        </div>
+      </div>
+
+      <!-- Service Cards Grid -->
+      <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="noServicesFound" class="hidden text-center py-12 bg-cream/60 rounded-3xl border border-stone-200/80">
+        <p class="font-serif-display text-xl font-bold text-charcoal">No matching services found</p>
+        <p class="text-sm text-muted mt-1">Try another search term or view all 15 listed salon services.</p>
+        <button onclick="clearServiceSearch(); filterServices('all');" class="mt-4 bg-charcoal text-white text-xs font-semibold px-5 py-2.5 rounded-full">
+          Show All 15 Services
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Our Work & Salon Gallery (With Live Owner Photo Replacement Feature) -->
+  <section id="gallery" class="py-16 sm:py-24 bg-cream">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold">Portfolio &amp; Space</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-charcoal mt-2">
+            Salon Gallery &amp; Posted Photos
+          </h2>
+          <p class="text-muted mt-2 max-w-xl text-sm sm:text-base">
+            Showcasing our Springsgate salon space, cuts, blow waves, highlights, and nail artistry. Click any photo to enlarge.
+          </p>
+        </div>
+
+        <!-- Live Demo Photo Swap Toggle -->
+        <div class="flex flex-wrap items-center gap-3">
+          <button
+            id="photoSwapToggleBtn"
+            onclick="togglePhotoSwapMode()"
+            class="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-charcoal border border-gold/60 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-sm transition-all"
+          >
+      <!-- Helper Banner when Swap Mode is Active (Includes Swap Logo File Option) -->
+      <div id="swapModeBanner" class="hidden mb-6 bg-amber-50 border border-gold/40 rounded-2xl p-4 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 text-sm">
+        <div class="flex items-center gap-2.5 text-charcoal">
+          <span class="px-2.5 py-0.5 rounded-full bg-gold text-white text-xs font-bold shrink-0">LIVE DEMO MODE</span>
+          <span>Click <strong>"Replace Photo"</strong> on the Hero or any gallery card, or load your exact <strong>Logo PNG</strong> file across the site.</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <button
+            onclick="triggerLogoUpload()"
+            class="bg-charcoal hover:bg-gold text-white text-xs font-bold px-3.5 py-2 rounded-full shadow-sm transition-colors flex items-center gap-1.5"
+          >
+            🏷️ Swap Logo File
+          </button>
+          <button onclick="resetGalleryPhotos()" class="text-xs font-semibold underline text-muted hover:text-charcoal">
+            Reset Sample Photos &amp; Logo
+          </button>
+        </div>
+      </div>
+
+      <!-- Hidden File Inputs for Swapping Photos -->
+      <input type="file" id="hiddenPhotoInput" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
+      <input type="file" id="hiddenHeroPhotoInput" accept="image/*" class="hidden" onchange="handleHeroPhotoUpload(event)" />
+
+      <!-- Gallery Grid -->
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Client Reviews Highlight Section -->
+  <section id="reviews" class="py-16 sm:py-24 bg-white border-y border-stone-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold">Client Love</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-charcoal mt-2">
+            Trusted by Springs Locals
+          </h2>
+        </div>
+
+        <!-- Google Rating Summary Pill -->
+        <div class="bg-cream border border-stone-200/90 rounded-2xl px-6 py-4 flex items-center gap-4">
+          <div class="text-3xl font-serif-display font-bold text-charcoal">4.3</div>
+          <div>
+            <div class="flex items-center text-amber-500 text-sm tracking-tight">
+              ★★★★★
+            </div>
+            <p class="text-xs text-muted font-medium mt-0.5">Based on 31 Google Reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="bg-cream/60 border border-stone-200/80 rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-sm">★★★★★</span>
+              <span class="text-xs font-medium text-muted">Google Review</span>
+            </div>
+            <p class="text-charcoal/90 text-sm sm:text-base leading-relaxed italic">
+              "Always friendly service and great attention to detail. Whether it's a fringe trim, blow wave, or full colour and highlights, they really listen to what you want."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-stone-200/70 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-gold/20 text-charcoal font-bold text-xs flex items-center justify-center">ML</div>
+            <div>
+              <p class="text-sm font-bold text-charcoal">Michelle L.</p>
+              <p class="text-xs text-muted">Regular Hair &amp; Colour Client</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-cream/60 border border-stone-200/80 rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-sm">★★★★★</span>
+              <span class="text-xs font-medium text-muted">Google Review</span>
+            </div>
+            <p class="text-charcoal/90 text-sm sm:text-base leading-relaxed italic">
+              "Super convenient location right at Springsgate Shopping Centre with easy parking. Great unisex hair cuts for the whole family at fair prices."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-stone-200/70 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-gold/20 text-charcoal font-bold text-xs flex items-center justify-center">DV</div>
+            <div>
+              <p class="text-sm font-bold text-charcoal">Deon V.</p>
+              <p class="text-xs text-muted">Springs Local</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-cream/60 border border-stone-200/80 rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-amber-500 text-sm">★★★★★</span>
+              <span class="text-xs font-medium text-muted">Google Review</span>
+            </div>
+            <p class="text-charcoal/90 text-sm sm:text-base leading-relaxed italic">
+              "Warm, welcoming atmosphere and clean salon. Love that I can get my manicure, pedicure, and hair treatment done in one stop."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-stone-200/70 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-full bg-gold/20 text-charcoal font-bold text-xs flex items-center justify-center">TN</div>
+            <div>
+              <p class="text-sm font-bold text-charcoal">Thandi N.</p>
+              <p class="text-xs text-muted">Nails &amp; Hair Care Client</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Interactive Appointment Request / WhatsApp Generator Widget -->
+  <section id="booking" class="py-16 sm:py-24 bg-cream">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-3xl shadow-xl border border-stone-200/80 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+        
+        <!-- Left Pitch / Info Column -->
+        <div class="lg:col-span-5 bg-charcoal text-cream p-8 sm:p-10 flex flex-col justify-between">
+          <div class="space-y-4">
+            <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-gold">Easy Booking</span>
+            <h2 class="font-serif-display text-3xl font-bold leading-tight">
+              Reserve Your Chair in Seconds
+            </h2>
+            <p class="text-white/75 text-sm leading-relaxed">
+              Select any of our 15 salon services, pick your preferred day and time, and send an instant WhatsApp booking request—or call our front desk directly.
+            </p>
+          </div>
+
+          <div class="space-y-4 pt-8 mt-8 border-t border-white/15 text-sm">
+            <div class="flex items-start gap-3">
+              <span class="w-8 h-8 rounded-full bg-white/10 text-gold flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs text-white/60 uppercase tracking-wider">Salon Landline</p>
+                <a href="tel:0113623302" class="font-semibold text-base hover:text-gold transition-colors">011 362 3302</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <span class="w-8 h-8 rounded-full bg-white/10 text-gold flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs text-white/60 uppercase tracking-wider">Booking Policy</p>
+                <p class="text-white/90">Appointments recommended; walk-ins welcome subject to chair availability.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form -->
+        <div class="lg:col-span-7 p-8 sm:p-10">
+          <form id="inlineBookingForm" onsubmit="handleInlineBooking(event)" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Your Name *</label>
+                <input
+                  type="text"
+                  id="inlineName"
+                  required
+                  placeholder="e.g. Sarah Meyer"
+                  class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Select Service (All 15) *</label>
+                <select
+                  id="inlineService"
+                  class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+                >
+                  <!-- Populated dynamically with all 15 exact services -->
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Preferred Day *</label>
+                <input
+                  type="date"
+                  id="inlineDate"
+                  required
+                  class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Preferred Time</label>
+                <select
+                  id="inlineTime"
+                  class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+                >
+                  <option value="Morning (08:30 – 11:30)">Morning (08:30 – 11:30)</option>
+                  <option value="Midday (11:30 – 14:30)">Midday (11:30 – 14:30)</option>
+                  <option value="Afternoon (14:30 – 17:30)">Afternoon (14:30 – 17:30)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1.5">Stylist Preference or Hair Notes (Optional)</label>
+              <textarea
+                id="inlineNotes"
+                rows="2"
+                placeholder="Share hair length, preferred stylist, or ask for a price quote..."
+                class="w-full px-4 py-3 rounded-xl bg-cream/70 border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+              ></textarea>
+            </div>
+
+            <!-- Live Preview Box of WhatsApp Message -->
+            <div class="bg-cream rounded-2xl p-4 border border-stone-200/80">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-muted">Generated WhatsApp Request Preview</span>
+                <button type="button" onclick="copyBookingMessage()" class="text-xs font-semibold text-gold hover:text-goldDark">
+                  Copy Text
+                </button>
+              </div>
+              <p id="liveMessagePreview" class="text-xs text-charcoal/85 font-mono leading-relaxed whitespace-pre-line"></p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+              <button
+                type="submit"
+                class="flex-1 bg-gold hover:bg-goldDark text-white font-semibold py-3.5 px-6 rounded-full shadow-md transition-all text-sm flex items-center justify-center gap-2"
+              >
+                Send Booking via WhatsApp
+              </button>
+              <a
+                href="tel:0113623302"
+                class="sm:w-auto bg-stone-100 hover:bg-stone-200 text-charcoal font-semibold py-3.5 px-6 rounded-full transition-all text-sm text-center"
+              >
+                Call 011 362 3302
+              </a>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Location, Embedded Google Map, Trading Hours & Amenities -->
+  <section id="location" class="bg-charcoal text-cream pt-16 pb-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Column 1: Prominent Circular Crest Badge, Heritage Callout, Address & Amenities -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="flex items-center gap-4">
+            <div
+              data-hj-logo-slot
+              class="w-20 h-20 rounded-full overflow-hidden bg-[#111111] border-2 border-white/85 shadow-lg shrink-0"
+            ></div>
+            <div>
+              <span class="inline-block text-[11px] font-bold uppercase tracking-[0.2em] text-gold">Est. 2009 Heritage</span>
+              <h3 class="font-serif-display text-2xl font-bold text-white leading-tight mt-0.5">Hair Junction &amp; Beauty</h3>
+              <p class="text-xs text-white/65 mt-0.5">17+ Years Serving Springs</p>
+            </div>
+          </div>
+
+          <p class="text-white/85 text-sm leading-relaxed">
+            <strong class="text-white block">Shop 13, Springsgate Shopping Centre</strong>
+            Cnr. Paul Kruger Rd &amp; Connaught Ave,<br />
+            Geduld, Springs, 1559
+          </p>
+
+          <div class="space-y-2 text-sm">
+            <a href="tel:0113623302" class="inline-flex items-center gap-2 text-gold hover:underline font-semibold">
+              <span>📞</span> 011 362 3302
+            </a>
+          </div>
+
+          <!-- Amenities Pills -->
+          <div class="pt-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-gold mb-2.5">Amenities &amp; Payments</p>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-3 py-1.5 rounded-full bg-white/10 text-white/90">♿ Wheelchair-Accessible Entrance &amp; Parking</span>
+              <span class="px-3 py-1.5 rounded-full bg-white/10 text-white/90">🚻 On-Site Restroom</span>
+              <span class="px-3 py-1.5 rounded-full bg-white/10 text-white/90">💳 Credit &amp; Debit Cards</span>
+              <span class="px-3 py-1.5 rounded-full bg-white/10 text-white/90">📱 NFC Tap-to-Pay</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Trading Hours with Live Status Badge -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gold">Trading Hours</h4>
+            <span id="openStatusBadge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+              Checking...
+            </span>
+          </div>
+
+          <ul class="space-y-2.5 text-sm text-white/85">
+            <li class="flex justify-between border-b border-white/10 pb-2">
+              <span>Monday – Thursday</span>
+              <span class="font-semibold text-white">8:30 AM – 5:30 PM</span>
+            </li>
+            <li class="flex justify-between border-b border-white/10 pb-2">
+              <span>Friday</span>
+              <span class="font-semibold text-white">8:30 AM – 6:00 PM</span>
+            </li>
+            <li class="flex justify-between border-b border-white/10 pb-2">
+              <span>Saturday</span>
+              <span class="font-semibold text-white">8:00 AM – 4:00 PM</span>
+            </li>
+            <li class="flex justify-between text-white/50">
+              <span>Sunday</span>
+              <span>Closed</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Embedded Google Map for Springsgate Shopping Centre -->
+        <div class="lg:col-span-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-gold">Springsgate Map</h4>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Hair+Junction+%26+Beauty+Shop+13+Springsgate+Shopping+Centre+Springs"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs text-white/75 hover:text-gold underline"
+            >
+              Get Directions &rarr;
+            </a>
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-white/15 bg-stone-800 h-52 shadow-lg">
+            <iframe
+              title="Hair Junction & Beauty at Springsgate Shopping Centre, Springs"
+              src="https://maps.google.com/maps?q=Springsgate%20Shopping%20Centre,%20Geduld,%20Springs,%201559&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Angelo Puza Concept Credit -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
+        <p>&copy; <span id="yearSpan"></span> Hair Junction &amp; Beauty. All rights reserved.</p>
+        <p class="text-white/80 bg-white/5 px-4 py-2 rounded-full border border-white/10">
+          Website Concept Preview prepared by <a href="https://angelo-puza.co.za" target="_blank" rel="noopener noreferrer" class="text-gold font-semibold hover:underline">Angelo Puza</a> (angelo-puza.co.za)
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Modal (Triggered by Navbar "Book Appointment", Hero CTA, or Service Cards) -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/70 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-stone-200 relative">
+      <button
+        onclick="closeBookingModal()"
+        aria-label="Close modal"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream hover:bg-stone-200 flex items-center justify-center text-charcoal"
+      >
+        ✕
+      </button>
+
+      <!-- Subtle Circular Brand Emblem at Top of Modal -->
+      <div class="flex items-center gap-3.5 pr-8">
+        <div
+          data-hj-logo-slot
+          class="w-12 h-12 rounded-full overflow-hidden bg-[#111111] ring-2 ring-charcoal/10 shadow-sm shrink-0"
+        ></div>
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-widest text-gold block">Quick Appointment &bull; Est. 2009</span>
+          <h3 class="font-serif-display text-2xl font-bold text-charcoal leading-tight">Book Your Visit</h3>
+        </div>
+      </div>
+      <p class="text-xs text-muted mt-2">Shop 13, Springsgate Shopping Centre &bull; 011 362 3302</p>
+
+      <form onsubmit="submitModalBooking(event)" class="space-y-4 mt-5">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1">Your Name *</label>
+          <input
+            type="text"
+            id="modalName"
+            required
+            placeholder="Enter your name"
+            class="w-full px-4 py-2.5 rounded-xl bg-cream border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+          />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1">Selected Service (All 15) *</label>
+          <select
+            id="modalService"
+            required
+            onchange="updateModalPreview()"
+            class="w-full px-4 py-2.5 rounded-xl bg-cream border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm font-medium"
+          >
+            <!-- Populated dynamically with all 15 exact services -->
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1">Preferred Date *</label>
+            <input
+              type="date"
+              id="modalDate"
+              required
+              onchange="updateModalPreview()"
+              class="w-full px-3 py-2.5 rounded-xl bg-cream border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-muted mb-1">Time Slot</label>
+            <select
+              id="modalTime"
+              onchange="updateModalPreview()"
+              class="w-full px-3 py-2.5 rounded-xl bg-cream border border-stone-200 focus:border-gold focus:bg-white focus:outline-none text-sm"
+            >
+              <option>Morning (8:30–11:30)</option>
+              <option>Midday (11:30–14:30)</option>
+              <option>Afternoon (14:30–17:30)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Live WhatsApp Message Preview inside Modal -->
+        <div class="bg-cream rounded-2xl p-3.5 border border-stone-200/80">
+          <span class="block text-[10px] font-bold uppercase tracking-wider text-muted mb-1">WhatsApp Message Preview</span>
+          <p id="modalMessagePreview" class="text-[11px] text-charcoal/85 font-mono leading-relaxed whitespace-pre-line"></p>
+        </div>
+
+        <div class="pt-1 space-y-2.5">
+          <button
+            type="submit"
+            class="w-full bg-gold hover:bg-goldDark text-white font-semibold py-3.5 rounded-full shadow-md transition-all text-sm"
+          >
+            Send WhatsApp Booking Request
+          </button>
+          <a
+            href="tel:0113623302"
+            class="block w-full text-center bg-cream hover:bg-stone-200 text-charcoal font-semibold py-3 rounded-full text-sm transition-colors"
+          >
+            Or Call Landline: 011 362 3302
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div id="lightboxModal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/90 backdrop-blur-sm">
+    <div onclick="event.stopPropagation()" class="max-w-3xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl">
+      <div class="relative bg-black max-h-[75vh] flex items-center justify-center">
+        <img id="lightboxImg" src="" alt="Gallery Preview" class="max-h-[75vh] w-auto object-contain" />
+        <button
+          onclick="closeLightbox()"
+          class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 text-charcoal font-bold flex items-center justify-center shadow-lg hover:bg-gold hover:text-white transition-colors"
+        >
+          ✕
+        </button>
+      </div>
+      <div class="p-5 flex items-center justify-between gap-4 bg-white">
+        <div>
+          <span id="lightboxTag" class="text-xs font-bold uppercase tracking-wider text-gold"></span>
+          <h4 id="lightboxTitle" class="font-serif-display text-lg font-bold text-charcoal"></h4>
+        </div>
+        <button
+          onclick="closeLightbox(); openBookingModal()"
+          class="bg-charcoal hover:bg-gold text-white text-xs font-semibold px-5 py-2.5 rounded-full transition-colors shrink-0"
+        >
+          Book Appointment
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Non-Blocking Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-charcoal text-white text-sm px-5 py-3.5 rounded-2xl shadow-xl border border-white/10 max-w-sm">
+    <p id="toastMsg"></p>
+  </div>
+
+  <script>
+    // 1. All 15 Exact Listed Services for Hair Junction & Beauty
+    const servicesData = [
+      // Cuts & Styling (6)
+      {
+        id: 1,
+        category: 'cuts-styling',
+        catLabel: 'Cuts & Styling',
+        icon: '✂️',
+        name: 'Hairdresser',
+        badge: 'Price on consultation',
+        desc: 'Full-service unisex hairdressing consultations, tailored styling, and complete hair makeovers by experienced stylists.',
+      },
+      {
+        id: 2,
+        category: 'cuts-styling',
+        catLabel: 'Cuts & Styling',
+        icon: '✂️',
+        name: 'Hair Cuts',
+        badge: 'Request quote',
+        desc: 'Precision scissor and clipper hair cuts for ladies, gents, and children—shaped to suit your face and hair texture.',
+      },
+      {
+        id: 3,
+        category: 'cuts-styling',
+        catLabel: 'Cuts & Styling',
+        icon: '💇',
+        name: 'Fringe trim',
+        badge: 'Request quote',
+        desc: 'Quick, neat fringe and bang shaping between full appointments to keep your frame looking fresh and balanced.',
+      },
+      {
+        id: 4,
+        category: 'cuts-styling',
+        catLabel: 'Cuts & Styling',
+        icon: '💨',
+        name: 'Blow Waves',
+        badge: 'Price on consultation',
+        desc: 'Volume-boosting salon wash and smooth or bouncy blow wave finish for everyday confidence or special occasions.',
+      },
+      {
+        id: 5,
+        category: 'cuts-styling',
+        catLabel: 'Cuts & Styling',
+        icon: '✨',
+        name: 'Hairstyling',
+        badge: 'Price on consultation',
+        desc: 'Custom heat styling, sleek straightening, soft waves, and event-ready hair finishes tailored to your look.',
+      },
+      {
+        id: 6,
+        category: 'cuts-styling',
+        catLabel: 'Cuts & Styling',
+        icon: '👑',
+        name: 'Updos',
+        badge: 'Price on consultation',
+        desc: 'Elegant bridal, matric farewell, and evening updos secured to last throughout your special celebration.',
+      },
+
+      // Colour & Extensions (3)
+      {
+        id: 7,
+        category: 'colour-extensions',
+        catLabel: 'Colour & Extensions',
+        icon: '🎨',
+        name: 'Hair colouring',
+        badge: 'Price on consultation',
+        desc: 'Rich all-over permanent or semi-permanent colour, root touch-ups, and grey blending formulated for vibrant shine.',
+      },
+      {
+        id: 8,
+        category: 'colour-extensions',
+        catLabel: 'Colour & Extensions',
+        icon: '🌟',
+        name: 'Highlights',
+        badge: 'Price on consultation',
+        desc: 'Sun-kissed foils, dimensional streaks, and custom brightening tones blended seamlessly with your natural base.',
+      },
+      {
+        id: 9,
+        category: 'colour-extensions',
+        catLabel: 'Colour & Extensions',
+        icon: '💁‍♀️',
+        name: 'Hair extensions',
+        badge: 'Price on consultation',
+        desc: 'Added length, fullness, and volume with professional hair extension fitting, blending, and maintenance care.',
+      },
+
+      // Hair Treatments & Perms (4)
+      {
+        id: 10,
+        category: 'treatments-perms',
+        catLabel: 'Hair Treatments & Perms',
+        icon: '🌿',
+        name: 'Treatments',
+        badge: 'Price on consultation',
+        desc: 'Restorative salon hair masks, scalp nourishment, and deep-conditioning repair for dry or heat-stressed hair.',
+      },
+      {
+        id: 11,
+        category: 'treatments-perms',
+        catLabel: 'Hair Treatments & Perms',
+        icon: '🍯',
+        name: 'Sweet Treatments',
+        badge: 'Price on consultation',
+        desc: 'Indulgent moisture-locking salon treatment leaving hair silky, soft, fragrant, and effortlessly manageable.',
+      },
+      {
+        id: 12,
+        category: 'treatments-perms',
+        catLabel: 'Hair Treatments & Perms',
+        icon: '🌀',
+        name: 'Curly hair',
+        badge: 'Price on consultation',
+        desc: 'Dedicated curl shaping, hydration, and frizz-control styling designed to define and celebrate natural curls.',
+      },
+      {
+        id: 13,
+        category: 'treatments-perms',
+        catLabel: 'Hair Treatments & Perms',
+        icon: '〰️',
+        name: 'Perms',
+        badge: 'Price on consultation',
+        desc: 'Long-lasting body, soft waves, or defined curls created with modern, gentle salon perm techniques.',
+      },
+
+      // Nails & Beauty (2)
+      {
+        id: 14,
+        category: 'nails-beauty',
+        catLabel: 'Nails & Beauty',
+        icon: '💅',
+        name: 'Manicure',
+        badge: 'Request quote',
+        desc: 'Precision nail shaping, gentle cuticle care, hand massage, and glossy classic or gel polish application.',
+      },
+      {
+        id: 15,
+        category: 'nails-beauty',
+        catLabel: 'Nails & Beauty',
+        icon: '🦶',
+        name: 'Pedicure',
+        badge: 'Request quote',
+        desc: 'Relaxing foot soak, exfoliation, heel smoothing, nail tidy, and long-lasting polish finish.',
+      },
+    ];
+
+    // 2. Gallery Items (With Swap-Photo Demo Support)
+    const defaultGalleryItems = [
+      {
+        id: 0,
+        tag: 'Salon Interior',
+        title: 'Modern Styling Stations at Springsgate',
+        img: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80',
+      },
+      {
+        id: 1,
+        tag: 'Hair colouring & Highlights',
+        title: 'Dimensional Highlights & Soft Waves',
+        img: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80',
+      },
+      {
+        id: 2,
+        tag: 'Hair Cuts & Blow Waves',
+        title: 'Precision Unisex Hairdressing',
+        img: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80',
+      },
+      {
+        id: 3,
+        tag: 'Updos & Hairstyling',
+        title: 'Bridal & Special Occasion Updos',
+        img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80',
+      },
+      {
+        id: 4,
+        tag: 'Manicure & Pedicure',
+        title: 'Glossy Manicure & Nail Care',
+        img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80',
+      },
+      {
+        id: 5,
+        tag: 'Curly hair & Treatments',
+        title: 'Healthy Shine & Sweet Treatments',
+        img: 'https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=900&q=80',
+      },
+    ];
+
+    const defaultHeroImg = 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85';
+
+    let galleryItems = JSON.parse(JSON.stringify(defaultGalleryItems));
+    let currentCategory = 'all';
+    let photoSwapMode = false;
+    let activeSwapIndex = null;
+    let customLogoDataUrl = null;
+
+    // Render Official Circular Crest Logo (SVG or Swapped PNG) into All Brand Slots
+    function renderAllLogos() {
+      const slots = document.querySelectorAll('[data-hj-logo-slot]');
+      const template = document.getElementById('hjCrestTemplate');
+
+      slots.forEach((slot) => {
+        slot.innerHTML = '';
+        if (customLogoDataUrl) {
+          const img = document.createElement('img');
+          img.src = customLogoDataUrl;
+          img.alt = 'Hair Junction & Beauty Official Logo';
+          img.className = 'w-full h-full object-cover';
+          slot.appendChild(img);
+        } else if (template) {
+          slot.appendChild(template.content.cloneNode(true));
+        }
+      });
+    }
+
+    function triggerLogoUpload() {
+      document.getElementById('hiddenLogoInput').click();
+    }
+
+    function handleLogoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        customLogoDataUrl = e.target.result;
+        renderAllLogos();
+        showToast('Official logo file updated across header, hero, footer & booking modal!');
+      };
+      reader.readAsDataURL(file);
+      event.target.value = '';
+    }
+
+    // Populate Service Dropdowns in Both Forms with All 15 Exact Services
+    function populateServiceDropdowns() {
+      const optionsHtml = servicesData
+        .map((s) => `<option value="${s.name}">${s.name} (${s.catLabel})</option>`)
+        .join('');
+
+      document.getElementById('inlineService').innerHTML = optionsHtml;
+      document.getElementById('modalService').innerHTML = optionsHtml;
+    }
+
+    // Render Service Cards with Category + Search Filter
+    function renderServices() {
+      const grid = document.getElementById('servicesGrid');
+      const emptyState = document.getElementById('noServicesFound');
+      const query = document.getElementById('serviceSearchInput').value.trim().toLowerCase();
+
+      const filtered = servicesData.filter((s) => {
+        const matchesCategory = currentCategory === 'all' || s.category === currentCategory;
+        const matchesQuery =
+          !query ||
+          s.name.toLowerCase().includes(query) ||
+          s.desc.toLowerCase().includes(query) ||
+          s.catLabel.toLowerCase().includes(query);
+        return matchesCategory && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered
+        .map(
+          (service) => `
+          <div class="bg-cream/60 hover:bg-white border border-stone-200/80 hover:border-gold/60 rounded-3xl p-6 flex flex-col justify-between transition-all hover:shadow-lg group">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-gold">
+                  <span>${service.icon}</span>
+                  ${service.catLabel}
+                </span>
+                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-white border border-stone-200 text-muted">
+                  ${service.badge}
+                </span>
+              </div>
+              <h3 class="font-serif-display text-xl font-bold text-charcoal group-hover:text-goldDark transition-colors">
+                ${service.name}
+              </h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">${service.desc}</p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-stone-200/70 flex items-center justify-between gap-2">
+              <span class="text-xs font-medium text-muted">Unisex &bull; Springsgate</span>
+              <button
+                onclick="openBookingModal('${service.name.replace(/'/g, "\\'")}')"
+                class="text-xs font-bold uppercase tracking-wider bg-charcoal group-hover:bg-gold text-white px-4 py-2.5 rounded-full transition-colors"
+              >
+                Book This
+              </button>
+            </div>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    function filterServices(category) {
+      currentCategory = category;
+      document.querySelectorAll('.service-tab').forEach((btn) => {
+        if (btn.dataset.cat === category) {
+          btn.classList.remove('bg-cream', 'text-charcoal', 'hover:bg-creamDark');
+          btn.classList.add('bg-charcoal', 'text-white', 'shadow-sm');
+        } else {
+          btn.classList.remove('bg-charcoal', 'text-white', 'shadow-sm');
+          btn.classList.add('bg-cream', 'text-charcoal', 'hover:bg-creamDark');
+        }
+      });
+      renderServices();
+    }
+
+    function handleServiceSearch() {
+      const input = document.getElementById('serviceSearchInput');
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (input.value.trim().length > 0) {
+        clearBtn.classList.remove('hidden');
+        clearBtn.classList.add('flex');
+      } else {
+        clearBtn.classList.add('hidden');
+        clearBtn.classList.remove('flex');
+      }
+      renderServices();
+    }
+
+    function clearServiceSearch() {
+      document.getElementById('serviceSearchInput').value = '';
+      handleServiceSearch();
+    }
+
+    // Render Gallery Grid
+    function renderGallery() {
+      const grid = document.getElementById('galleryGrid');
+      grid.innerHTML = galleryItems
+        .map(
+          (item, index) => `
+          <div class="group relative rounded-3xl overflow-hidden bg-stone-200 border-2 border-white shadow-md aspect-[4/3]">
+            <img
+              src="${item.img}"
+              onerror="this.src='https://placehold.co/800x600/EFE8DC/1E1C1A?text=Hair+Junction+Salon'"
+              alt="${item.title}"
+              onclick="handleGalleryClick(${index})"
+              class="w-full h-full object-cover cursor-pointer group-hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/15 to-transparent pointer-events-none"></div>
+
+            <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-2">
+              <div class="pointer-events-none">
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-gold">${item.tag}</span>
+                <h3 class="text-white font-serif-display font-semibold text-base leading-snug">${item.title}</h3>
+              </div>
+
+              ${
+                photoSwapMode
+                  ? `<button
+                      onclick="triggerPhotoUpload(${index})"
+                      class="shrink-0 bg-gold hover:bg-goldDark text-white text-xs font-bold px-3.5 py-2 rounded-full shadow-lg flex items-center gap-1.5 transition-transform active:scale-95"
+                    >
+                      📷 Replace Photo
+                    </button>`
+                  : `<button
+                      onclick="openLightbox(${index})"
+                      aria-label="Expand image"
+                      class="shrink-0 w-9 h-9 rounded-full bg-white/90 text-charcoal hover:bg-gold hover:text-white flex items-center justify-center transition-colors"
+                    >
+                      ⤢
+                    </button>`
+              }
+            </div>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    function togglePhotoSwapMode() {
+      photoSwapMode = !photoSwapMode;
+      const banner = document.getElementById('swapModeBanner');
+      const btn = document.getElementById('photoSwapToggleBtn');
+      const label = document.getElementById('photoSwapBtnLabel');
+      const heroBtn = document.getElementById('heroReplaceBtn');
+
+      if (photoSwapMode) {
+        banner.classList.remove('hidden');
+        heroBtn.classList.remove('hidden');
+        btn.classList.add('bg-gold', 'text-white', 'border-gold');
+        btn.classList.remove('bg-white', 'text-charcoal');
+        label.textContent = 'Done Swapping Photos';
+        showToast('Demo Mode Active: Tap "Replace Photo" on the Hero or any gallery card to load your own salon photos.');
+      } else {
+        banner.classList.add('hidden');
+        heroBtn.classList.add('hidden');
+        btn.classList.remove('bg-gold', 'text-white', 'border-gold');
+        btn.classList.add('bg-white', 'text-charcoal');
+        label.textContent = 'Preview with Your Own Salon Photos';
+      }
+      renderGallery();
+    }
+
+    function triggerHeroPhotoUpload() {
+      document.getElementById('hiddenHeroPhotoInput').click();
+    }
+
+    function handleHeroPhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        document.getElementById('heroMainImg').src = e.target.result;
+        showToast('Hero photo updated with your salon image!');
+      };
+      reader.readAsDataURL(file);
+      event.target.value = '';
+    }
+
+    function triggerPhotoUpload(index) {
+      activeSwapIndex = index;
+      document.getElementById('hiddenPhotoInput').click();
+    }
+
+    function handlePhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file || activeSwapIndex === null) return;
+
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        galleryItems[activeSwapIndex].img = e.target.result;
+        galleryItems[activeSwapIndex].tag = 'Posted Salon Photo';
+        renderGallery();
+        showToast('Gallery photo updated! Looks great on the site.');
+      };
+      reader.readAsDataURL(file);
+      event.target.value = '';
+    }
+
+    function resetGalleryPhotos() {
+      galleryItems = JSON.parse(JSON.stringify(defaultGalleryItems));
+      document.getElementById('heroMainImg').src = defaultHeroImg;
+      customLogoDataUrl = null;
+      renderAllLogos();
+      renderGallery();
+      showToast('Hero, Gallery & Crest Logo reset to defaults.');
+    }
+
+    function handleGalleryClick(index) {
+      if (photoSwapMode) {
+        triggerPhotoUpload(index);
+      } else {
+        openLightbox(index);
+      }
+    }
+
+    // Lightbox Controls
+    function openLightbox(index) {
+      const item = galleryItems[index];
+      document.getElementById('lightboxImg').src = item.img;
+      document.getElementById('lightboxTag').textContent = item.tag;
+      document.getElementById('lightboxTitle').textContent = item.title;
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Booking Modal Controls
+    function openBookingModal(serviceName = 'Hairdresser') {
+      const selectEl = document.getElementById('modalService');
+      const matchingOption = Array.from(selectEl.options).find((opt) => opt.value === serviceName);
+      if (matchingOption) {
+        selectEl.value = serviceName;
+      } else {
+        selectEl.selectedIndex = 0;
+      }
+      updateModalPreview();
+      const modal = document.getElementById('bookingModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('bookingModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function updateModalPreview() {
+      const name = document.getElementById('modalName').value.trim() || '[Your Name]';
+      const service = document.getElementById('modalService').value;
+      const date = document.getElementById('modalDate').value || '[Preferred Date]';
+      const time = document.getElementById('modalTime').value;
+
+      const message = `Hi Hair Junction & Beauty! 👋\nI'd like to book an appointment:\n• Name: ${name}\n• Service: ${service}\n• Date: ${date} (${time})\n\nSent via your website.`;
+      document.getElementById('modalMessagePreview').textContent = message;
+      return message;
+    }
+
+    function submitModalBooking(e) {
+      e.preventDefault();
+      const message = updateModalPreview();
+      closeBookingModal();
+      copyTextToClipboard(message);
+      showToast('WhatsApp booking message copied & ready! In the live site, this opens WhatsApp directly to your salon number.');
+    }
+
+    // Inline Booking Form & Live Preview
+    function updateLivePreview() {
+      const name = document.getElementById('inlineName').value.trim() || '[Your Name]';
+      const service = document.getElementById('inlineService').value;
+      const date = document.getElementById('inlineDate').value || '[Preferred Date]';
+      const time = document.getElementById('inlineTime').value;
+      const notes = document.getElementById('inlineNotes').value.trim();
+
+      let msg = `Hi Hair Junction & Beauty! 👋 I'd like to request an appointment:\n• Name: ${name}\n• Service: ${service}\n• Preferred Day: ${date} (${time})`;
+      if (notes) {
+        msg += `\n• Notes: ${notes}`;
+      }
+      document.getElementById('liveMessagePreview').textContent = msg;
+      return msg;
+    }
+
+    function handleInlineBooking(e) {
+      e.preventDefault();
+      const msg = updateLivePreview();
+      copyTextToClipboard(msg);
+      showToast('Booking request copied! In the live site, this launches WhatsApp directly to your salon phone.');
+    }
+
+    function copyBookingMessage() {
+      const msg = updateLivePreview();
+      copyTextToClipboard(msg);
+      showToast('Booking message copied to clipboard!');
+    }
+
+    function copyTextToClipboard(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Toast Helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4500);
+    }
+
+    // Live Salon Open/Closed Status Indicator (SAST / Africa/Johannesburg)
+    function updateSalonStatus() {
+      let day, mins;
+      try {
+        const sastString = new Date().toLocaleString('en-US', { timeZone: 'Africa/Johannesburg' });
+        const sastDate = new Date(sastString);
+        day = sastDate.getDay();
+        mins = sastDate.getHours() * 60 + sastDate.getMinutes();
+      } catch (e) {
+        const now = new Date();
+        day = now.getDay();
+        mins = now.getHours() * 60 + now.getMinutes();
+      }
+
+      let isOpen = false;
+      let todayHours = 'Closed Today';
+
+      if (day >= 1 && day <= 4) {
+        todayHours = '8:30 AM – 5:30 PM';
+        isOpen = mins >= 8 * 60 + 30 && mins < 17 * 60 + 30;
+      } else if (day === 5) {
+        todayHours = '8:30 AM – 6:00 PM';
+        isOpen = mins >= 8 * 60 + 30 && mins < 18 * 60;
+      } else if (day === 6) {
+        todayHours = '8:00 AM – 4:00 PM';
+        isOpen = mins >= 8 * 60 && mins < 16 * 60;
+      }
+
+      const heroHoursEl = document.getElementById('heroHoursText');
+      if (heroHoursEl) heroHoursEl.textContent = todayHours;
+
+      // Footer dark badge
+      const footerBadge = document.getElementById('openStatusBadge');
+      if (footerBadge) {
+        if (isOpen) {
+          footerBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300';
+          footerBadge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Open Now';
+        } else {
+          footerBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300';
+          footerBadge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> Closed Now';
+        }
+      }
+
+      // Navbar & Mobile light badges
+      const navBadge = document.getElementById('navStatusBadge');
+      const mobileBadge = document.getElementById('mobileStatusBadge');
+      [navBadge, mobileBadge].forEach((el) => {
+        if (!el) return;
+        if (isOpen) {
+          el.className = el === navBadge
+            ? 'hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 border border-emerald-200'
+            : 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800';
+          el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span> Open Now';
+        } else {
+          el.className = el === navBadge
+            ? 'hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-stone-200/80 text-charcoal border border-stone-300'
+            : 'inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-stone-200 text-charcoal';
+          el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span> Closed Now';
+        }
+      });
+    }
+
+    // Initialize Page
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+      // Set default tomorrow date on inputs
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const isoDate = tomorrow.toISOString().split('T')[0];
+      document.getElementById('inlineDate').value = isoDate;
+      document.getElementById('modalDate').value = isoDate;
+
+      renderAllLogos();
+      populateServiceDropdowns();
+      renderServices();
+      renderGallery();
+      updateSalonStatus();
+      updateLivePreview();
+      updateModalPreview();
+
+      ['inlineName', 'inlineService', 'inlineDate', 'inlineTime', 'inlineNotes'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', updateLivePreview);
+        document.getElementById(id).addEventListener('change', updateLivePreview);
+      });
+
+      document.getElementById('modalName').addEventListener('input', updateModalPreview);
+    });
+  </script>
+</body>
+</html>
