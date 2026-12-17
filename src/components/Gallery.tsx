@@ -62,8 +62,16 @@ export default function Gallery({ onBookAppointment }: GalleryProps) {
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeLightbox()
     }
-    if (lightboxOpen) window.addEventListener('keydown', handleKey)
-    return () => window.removeEventListener('keydown', handleKey)
+    if (lightboxOpen) {
+      const prevOverflow = document.body.style.overflow
+      document.body.style.overflow = 'hidden'
+      window.addEventListener('keydown', handleKey)
+      return () => {
+        window.removeEventListener('keydown', handleKey)
+        document.body.style.overflow = prevOverflow
+      }
+    }
+    return
   }, [lightboxOpen, closeLightbox])
 
   return (
@@ -100,14 +108,14 @@ export default function Gallery({ onBookAppointment }: GalleryProps) {
 
       {lightboxOpen && currentItem && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/90 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/90 backdrop-blur-sm overscroll-contain"
           onClick={closeLightbox}
           role="dialog"
           aria-modal="true"
           aria-label="Enlarged gallery photo"
         >
           <div
-            className="w-full max-w-3xl mx-auto bg-white rounded-3xl overflow-hidden shadow-2xl relative"
+            className="w-full max-w-3xl mx-auto max-h-[90vh] overflow-y-auto overscroll-contain bg-white rounded-3xl overflow-hidden shadow-2xl relative"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="relative bg-black max-h-[75vh] flex items-center justify-center">

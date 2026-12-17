@@ -47,6 +47,9 @@ export default function BookingModal({ isOpen, onClose, preselectService }: Book
   useEffect(() => {
     if (!isOpen) return
 
+    const prevOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+
     prevFocus.current = document.activeElement as HTMLElement
     const firstFocusable = modalRef.current?.querySelector<HTMLElement>('button, input, select, textarea')
     firstFocusable?.focus()
@@ -60,6 +63,7 @@ export default function BookingModal({ isOpen, onClose, preselectService }: Book
     window.addEventListener('keydown', handleKey)
     return () => {
       window.removeEventListener('keydown', handleKey)
+      document.body.style.overflow = prevOverflow
       prevFocus.current?.focus()
     }
   }, [isOpen, onClose])
@@ -68,7 +72,7 @@ export default function BookingModal({ isOpen, onClose, preselectService }: Book
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/70 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/70 backdrop-blur-sm overscroll-contain"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -76,7 +80,7 @@ export default function BookingModal({ isOpen, onClose, preselectService }: Book
     >
       <div
         ref={modalRef}
-        className="w-full max-w-md mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-stone-200 relative"
+        className="w-full max-w-md mx-auto max-h-[90vh] overflow-y-auto overscroll-contain bg-white rounded-3xl p-5 sm:p-8 shadow-2xl border border-stone-200 relative"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -131,7 +135,7 @@ export default function BookingModal({ isOpen, onClose, preselectService }: Book
             </select>
           </div>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-muted mb-1">
                 Preferred Date *
