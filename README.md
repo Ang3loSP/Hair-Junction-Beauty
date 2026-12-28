@@ -1,6 +1,6 @@
 # Hair Junction & Beauty
 
-Official website for **Hair Junction & Beauty** — a unisex hair & beauty salon established in 2009, located at Shop 13, Springsgate Shopping Centre, Cnr. Paul Kruger Rd & Connaught Ave, Geduld, Springs, 1559, South Africa.
+Concept website for **Hair Junction & Beauty** — a unisex hair & beauty salon established in 2009, located at Shop 13, Springsgate Shopping Centre, Cnr. Paul Kruger Rd & Connaught Ave, Geduld, Springs, 1559, South Africa.
 
 Built with React 19, TypeScript (strict), Vite, and Tailwind CSS v4. Deployed to Cloudflare Pages as static HTML.
 
