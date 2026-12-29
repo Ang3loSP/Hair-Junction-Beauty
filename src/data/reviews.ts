@@ -26,8 +26,8 @@ export const REVIEWS: Review[] = [
     rating: 5,
     source: "Google Review",
     text:
-      "Super convenient location right at Springsgate Shopping Centre with easy parking. Great unisex hair cuts for the whole family at fair prices.",
-    role: "Springs Local",
+      "Super convenient location in Johannesburg with easy parking. Great unisex hair cuts for the whole family at fair prices.",
+    role: "Johannesburg Local (Demo)",
   },
   {
     id: 3,

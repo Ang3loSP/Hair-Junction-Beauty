@@ -23,34 +23,44 @@ export default function LocationFooter() {
               <LogoCrest size="xl" className="border-2 border-white/85 shadow-lg" />
               <div>
                 <span className="inline-block text-[11px] font-bold uppercase tracking-[0.2em] text-gold">
-                  Est. 2009 Heritage
+                  Concept Demo Studio
                 </span>
                 <h3 className="font-serif text-2xl font-bold text-white leading-tight mt-0.5">
-                  Hair Junction & Beauty
+                  {salon.name}
                 </h3>
-                <p className="text-xs text-white/65 mt-0.5">17+ Years Serving Springs</p>
+                <p className="text-xs text-white/65 mt-0.5">{salon.tagline}</p>
               </div>
             </div>
 
             <p className="text-white/85 text-sm leading-relaxed">
-              <strong className="text-white block">Shop 13, Springsgate Shopping Centre</strong>
-              <br />
-              Cnr. Paul Kruger Rd & Connaught Ave,<br />
-              Geduld, Springs, 1559
+              <strong className="text-white block">{salon.shortAddress}</strong>
+              Johannesburg (Demo Location)
             </p>
 
             <div className="space-y-2 text-sm">
               <a
-                href="tel:+27113623302"
-                className="inline-flex items-center gap-2 text-gold hover:underline font-semibold"
+                href={salon.phoneHref}
+                className="flex items-center gap-2 text-gold hover:underline font-semibold"
               >
-                <span>📞</span> 011 362 3302
+                <span>📞</span> {salon.phoneDisplay}
+              </a>
+              <a
+                href={salon.emailHref}
+                className="flex items-center gap-2 text-white/85 hover:text-gold hover:underline"
+              >
+                <span>✉️</span> {salon.email}
+              </a>
+              <a
+                href={salon.socialUrl}
+                className="inline-flex items-center gap-2 text-white/75 hover:text-gold hover:underline"
+              >
+                <span>@</span> {salon.socialHandle}
               </a>
             </div>
 
             <div className="pt-1">
               <p className="text-xs font-bold uppercase tracking-wider text-gold mb-2.5">
-                Amenities & Payments
+                Amenities &amp; Payments
               </p>
               <div className="flex flex-wrap gap-2 text-xs">
                 {salon.amenities.map((amenity, i) => (
@@ -85,19 +95,12 @@ export default function LocationFooter() {
 
           <div className="lg:col-span-4 space-y-3">
             <div className="flex items-center justify-between">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-gold">Springsgate Map</h4>
-              <a
-                href={salon.mapsDirectionsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs text-white/75 hover:text-gold underline"
-              >
-                Get Directions →
-              </a>
+              <h4 className="text-xs font-bold uppercase tracking-wider text-gold">Demo Location Map</h4>
+              <span className="text-xs text-white/60">Johannesburg</span>
             </div>
             <div className="rounded-2xl overflow-hidden border border-white/15 bg-stone-800 h-52 shadow-lg">
               <iframe
-                title="Hair Junction & Beauty at Springsgate Shopping Centre, Springs"
+                title="Velour Hair & Beauty Demo Location Map"
                 src={salon.mapsEmbedUrl}
                 className="w-full h-full border-0"
                 loading="lazy"
@@ -109,13 +112,17 @@ export default function LocationFooter() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
-          <p>© {CURRENT_YEAR} Hair Junction & Beauty. All rights reserved.</p>
+          <p>© {CURRENT_YEAR} {salon.name}. All rights reserved.</p>
           <p className="text-white/80 bg-white/5 px-4 py-2 rounded-full border border-white/10">
-            Website Concept Preview prepared by{' '}
-            <a href="https://angelo-puza.co.za" target="_blank" rel="noopener noreferrer" className="text-gold font-semibold hover:underline">
+            Concept / Demo Project by{' '}
+            <a
+              href="https://angelo-puza.co.za/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold font-semibold hover:underline"
+            >
               Angelo Puza
-            </a>{' '}
-            (angelo-puza.co.za)
+            </a>
           </p>
         </div>
       </div>

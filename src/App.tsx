@@ -41,7 +41,7 @@ export default function App() {
         <ServiceMenu onBookAppointment={onBookAppointment} />
         <Gallery onBookAppointment={onBookAppointment} />
         <Reviews />
-        <InlineBooking onCopySuccess={() => showToast('Booking message copied to clipboard!')} />
+        <InlineBooking onCopySuccess={() => showToast('Demo only — no real booking was made. Message copied!')} />
       </main>
       <LocationFooter />
       {bookingOpen && (

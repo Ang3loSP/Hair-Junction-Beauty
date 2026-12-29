@@ -25,10 +25,10 @@ export default function Navbar({ onBookAppointment }: NavbarProps) {
             <LogoCrest size="sm" className="group-hover:scale-105 transition-transform" />
             <div className="min-w-0">
               <span className="block font-serif font-bold text-sm sm:text-lg tracking-wide text-charcoal leading-tight truncate whitespace-nowrap">
-                Hair Junction <span className="text-gold italic font-medium">&</span> Beauty
+                Velour <span className="text-gold italic font-medium">Hair &amp;</span> Beauty
               </span>
               <span className="block text-[9px] sm:text-[11px] font-semibold uppercase tracking-[0.16em] text-muted whitespace-nowrap">
-                Est. 2009 • Springsgate
+                Concept Demo • Johannesburg
               </span>
             </div>
           </a>

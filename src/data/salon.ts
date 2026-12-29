@@ -7,13 +7,17 @@ export interface DayHours {
 
 export interface Salon {
   name: string;
+  shortName: string;
   tagline: string;
-  establishedYear: number;
   address: string;
+  shortAddress: string;
   phoneDisplay: string;
   phoneHref: string;
+  email: string;
+  emailHref: string;
   whatsappNumber: string;
-  facebookUrl: string;
+  socialHandle: string;
+  socialUrl: string;
   googleRating: number;
   googleReviewCount: number;
   mapsEmbedUrl: string;
@@ -23,20 +27,23 @@ export interface Salon {
 }
 
 export const salon: Salon = {
-  name: "Hair Junction & Beauty",
-  tagline: "Unisex Hair & Beauty Salon • Springsgate Shopping Centre",
-  establishedYear: 2009,
-  address: "Shop 13, Springsgate Shopping Centre, Cnr. Paul Kruger Rd & Connaught Ave, Geduld, Springs, 1559",
-  phoneDisplay: "011 362 3302",
-  phoneHref: "tel:+27113623302",
+  name: "Velour Hair & Beauty",
+  shortName: "Velour",
+  tagline: "Modern Hair, Nails & Beauty Studio",
+  address: "123 Example Street, Johannesburg (Demo Location)",
+  shortAddress: "123 Example Street",
+  phoneDisplay: "+27 (0)00 000 0000",
+  phoneHref: "tel:+27000000000",
+  email: "hello@velourstudio-demo.co.za",
+  emailHref: "mailto:hello@velourstudio-demo.co.za",
   whatsappNumber: "",
-  facebookUrl: "https://www.facebook.com/HairJunctionAndBeauty/",
-  googleRating: 4.3,
+  socialHandle: "@velourstudio.demo",
+  socialUrl: "#",
+  googleRating: 4.8,
   googleReviewCount: 31,
   mapsEmbedUrl:
-    "https://maps.google.com/maps?q=Springsgate%20Shopping%20Centre,%20Geduld,%20Springs,%201559&t=&z=15&ie=UTF8&iwloc=&output=embed",
-  mapsDirectionsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Hair+Junction+%26+Beauty+Shop+13+Springsgate+Shopping+Centre+Springs",
+    "https://maps.google.com/maps?q=Johannesburg,%20South%20Africa&t=&z=13&ie=UTF8&iwloc=&output=embed",
+  mapsDirectionsUrl: "#location",
   amenities: [
     "Wheelchair-Accessible Entrance & Parking",
     "On-Site Restroom",
@@ -55,4 +62,4 @@ export const salon: Salon = {
 };
 
 export const SALON_NAME = salon.name;
-export const ESTABLISHED_YEAR = salon.establishedYear;
+export const SALON_SHORT_NAME = salon.shortName;

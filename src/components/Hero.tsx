@@ -18,20 +18,20 @@ export default function Hero({ onBookAppointment }: HeroProps) {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex flex-wrap items-center gap-2 bg-white border border-stone-200/90 px-3.5 py-1.5 rounded-full text-xs font-medium text-charcoal shadow-sm">
               <span className="inline-flex items-center gap-1.5 font-bold text-charcoal">
-                <span className="w-2 h-2 rounded-full bg-charcoal" />
-                Established {salon.establishedYear} • 17+ Years in Springs
+                <span className="w-2 h-2 rounded-full bg-gold" />
+                Concept Demo • Johannesburg
               </span>
               <span className="text-stone-300">•</span>
               <span className="inline-flex items-center gap-1 font-semibold text-gold-dark">
-                Google {salon.googleRating} ★
+                Demo Rating {salon.googleRating} ★
               </span>
               <span className="text-muted">({salon.googleReviewCount} Reviews)</span>
               <span className="text-stone-300 hidden sm:inline">•</span>
-              <span className="text-muted hidden sm:inline">Unisex Salon</span>
+              <span className="text-muted hidden sm:inline">Unisex Studio</span>
             </div>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal tracking-tight leading-[1.12]">
-              Hair Junction <span className="text-gold italic font-medium">&</span> Beauty
+              Velour <span className="text-gold italic font-medium">Hair &amp;</span> Beauty
             </h1>
 
             <p className="text-base sm:text-lg font-semibold text-gold-dark tracking-wide">
@@ -39,8 +39,8 @@ export default function Hero({ onBookAppointment }: HeroProps) {
             </p>
 
             <p className="text-base sm:text-lg text-muted max-w-xl leading-relaxed">
-              Serving Geduld and Springs since 2009—offering precision cuts, blow waves, colouring, highlights,
-              extensions, perms, restorative treatments, manicures, and pedicures.
+              A modern hair, nails &amp; beauty studio concept in Johannesburg—offering precision cuts, blow waves,
+              colouring, highlights, extensions, perms, restorative treatments, manicures, and pedicures.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
@@ -68,7 +68,7 @@ export default function Hero({ onBookAppointment }: HeroProps) {
             <div className="pt-4 grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-stone-200/80 text-sm">
               <div>
                 <span className="block text-xs uppercase tracking-wider text-muted">Location</span>
-                <span className="font-semibold text-charcoal">Shop 13, Springsgate</span>
+                <span className="font-semibold text-charcoal">{salon.shortAddress}</span>
               </div>
               <div>
                 <span className="block text-xs uppercase tracking-wider text-muted">Payments</span>
@@ -85,7 +85,7 @@ export default function Hero({ onBookAppointment }: HeroProps) {
             <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-stone-200 aspect-[4/5] max-h-[540px] mx-auto group">
               <img
                 src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85"
-                alt="Modern hair styling station at Hair Junction & Beauty"
+                alt="Modern hair styling station at Velour Hair & Beauty"
                 className="w-full h-full object-cover"
                 onError={() => setImageError(true)}
               />
@@ -103,10 +103,10 @@ export default function Hero({ onBookAppointment }: HeroProps) {
               <div className="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md rounded-2xl p-4 shadow-lg flex items-center justify-between gap-3">
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-gold">
-                    Shop 13 • Springsgate
+                    {salon.shortAddress}
                   </p>
                   <p className="text-sm font-bold text-charcoal">
-                    Cnr. Paul Kruger Rd & Connaught Ave
+                    Johannesburg (Demo Location)
                   </p>
                 </div>
                 <a

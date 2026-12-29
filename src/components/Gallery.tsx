@@ -84,18 +84,16 @@ export default function Gallery({ onBookAppointment }: GalleryProps) {
               Salon Gallery & Posted Photos
             </h2>
             <p className="text-muted mt-2 max-w-xl text-sm sm:text-base">
-              Showcasing our Springsgate salon space, cuts, blow waves, highlights, and nail artistry. Click any photo
+              Showcasing our studio space, cuts, blow waves, highlights, and nail artistry. Click any photo
               to enlarge.
             </p>
           </div>
 
           <a
-            href={salon.facebookUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={salon.socialUrl}
             className="inline-flex items-center gap-2 bg-white hover:bg-stone-50 text-charcoal border border-gold/60 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-sm transition-all"
           >
-            <span>Follow Our Latest Work on Facebook</span>
+            <span>Follow {salon.socialHandle}</span>
           </a>
         </div>
 

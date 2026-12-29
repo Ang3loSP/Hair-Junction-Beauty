@@ -1,4 +1,4 @@
-# AGENTS.md — Hair Junction & Beauty Website
+# AGENTS.md — Velour Hair & Beauty (Concept Demo)
 
 ## Response etiquette
 - Always start every response with the user's name, Angelo
@@ -11,11 +11,14 @@
 - Package manager: `npm` (`npm run dev`, `npm run build`, `npm run lint`).
 - Deployment target: Cloudflare Pages static output (`dist/`). Do NOT add SSR backends, databases, or paid third-party APIs.
 
-## Business Ground Truth (Never Hallucinate)
-- Name: Hair Junction & Beauty (Est. 2009)
-- Address: Shop 13, Springsgate Shopping Centre, Cnr. Paul Kruger Rd & Connaught Ave, Geduld, Springs, 1559
-- Landline: 011 362 3302 (`+27113623302`)
-- Facebook: https://www.facebook.com/HairJunctionAndBeauty/
+## Demo Brand Identity
+- Name: Velour Hair & Beauty
+- Short/Wordmark: Velour
+- Tagline: Modern Hair, Nails & Beauty Studio
+- Address: 123 Example Street, Johannesburg (Demo Location)
+- Phone: +27 (0)00 000 0000 (`tel:+27000000000`)
+- Email: hello@velourstudio-demo.co.za
+- Social: `@velourstudio.demo` (`#`)
 - Hours: Mon–Thu 08:30–17:30 | Fri 08:30–18:00 | Sat 08:00–16:00 | Sun Closed
 - Exact 15 Services (do not add or rename without approval): Hairdresser, Fringe trim, Curly hair, Hair colouring, Hair extensions, Hairstyling, Manicure, Pedicure, Updos, Blow Waves, Hair Cuts, Highlights, Perms, Sweet Treatments, Treatments.
 
@@ -26,29 +29,28 @@
 - Zero inline scripts or inline styles in HTML (exception: `application/ld+json` JSON-LD block); all behavior and presentation via CSS/TS modules.
 - Verify `npm run build` exits with 0 TypeScript or bundling errors after every task.
 
-hair-junction-website/
-├── AGENTS.md                     # Global rules for agy, opencode & kilocode
-├──TheHairJunction&Beauty.png     # This can be moved to the appropriate place.
-├──hair_junction_beauty_website_mockup.html   # Website Mockup that we are going to be recreating.
-├── .agents/
-│   └── skills/
-│       ├── salon-brand/SKILL.md  # Colors, Est. 2009 crest rules, typography, tone
-│       └── local-seo/SKILL.md    # JSON-LD HairSalon schema, Springsgate geo tags
+velour-hair-beauty-demo/
+├── AGENTS.md                     # Global rules for coding agents
 ├── public/
-│   ├── logo-crest.png            # Official circular black/white EST. 2009 logo
-│   ├── favicon.ico               # Generated from crest
-│   ├── og-cover.jpg              # 1200x630 WhatsApp/Facebook share card
-│   └── images/gallery/           # Optimized WebP salon & hair photos
+│   ├── _headers                  # Cloudflare Pages security headers
+│   ├── favicon.svg               # Inline Velour monogram icon
+│   └── icons.svg
 ├── src/
 │   ├── data/
-│   │   ├── salon.ts              # Address, hours, phone, Facebook URL, coordinates
-│   │   └── services.ts           # Exact 15 services, categories, durations, price flags
+│   │   ├── salon.ts              # Demo address, hours, phone, email, social handle
+│   │   ├── services.ts           # Exact 15 services & categories
+│   │   ├── gallery.ts            # Stock gallery items
+│   │   └── reviews.ts            # Demo client testimonials
 │   ├── components/
 │   │   ├── Navbar.tsx            # Sticky header + live SAST Open/Closed badge
-│   │   ├── Hero.tsx              # Est. 2009 trust badge, 4.3★ Google proof, primary CTAs
+│   │   ├── Hero.tsx              # Demo badge, tagline, primary CTAs
 │   │   ├── ServiceMenu.tsx       # Category tabs + live search across all 15 services
-│   │   ├── Gallery.tsx           # WebP lightbox + Facebook (@HairJunctionAndBeauty) CTA
-│   │   ├── LocationHours.tsx     # Springsgate map, Mon–Sun hours, wheelchair/NFC badges
-│   │   └── BookingModal.tsx      # Service pre-select + WhatsApp message builder
+│   │   ├── Gallery.tsx           # Lightbox + @velourstudio.demo CTA
+│   │   ├── Reviews.tsx           # Client testimonials
+│   │   ├── InlineBooking.tsx     # Inline demo booking request builder
+│   │   ├── LocationFooter.tsx    # Demo location, hours, map, Concept Demo disclosure
+│   │   ├── LogoCrest.tsx         # Crisp inline SVG Velour monogram
+│   │   ├── BookingModal.tsx      # Service pre-select + demo notice on submit
+│   │   └── Toast.tsx             # Accessible toast notification
 │   └── App.tsx
-└── index.html                    # Semantic meta tags + LocalBusiness JSON-LD
+└── index.html                    # Semantic meta tags + HairSalon JSON-LD

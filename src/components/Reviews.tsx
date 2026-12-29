@@ -8,7 +8,7 @@ export default function Reviews() {
           <div>
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Client Love</span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal mt-2">
-              Trusted by Springs Locals
+              Loved by Demo Clients
             </h2>
           </div>
 

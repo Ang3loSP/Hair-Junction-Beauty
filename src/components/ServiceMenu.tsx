@@ -26,7 +26,7 @@ function ServiceCard({ service, onBook }: ServiceCardProps) {
       </div>
 
       <div className="mt-6 pt-4 border-t border-stone-200/70 flex items-center justify-between gap-2">
-        <span className="text-xs font-medium text-muted">Unisex • Springsgate</span>
+        <span className="text-xs font-medium text-muted">Unisex • Velour Studio</span>
         <button
           onClick={() => onBook(service.name)}
           className="text-xs font-bold uppercase tracking-wider bg-charcoal group-hover:bg-gold text-white px-4 py-2.5 rounded-full transition-colors"

@@ -1,5 +1,6 @@
 import { useState, useCallback, useMemo } from 'react'
 import { SERVICES } from '../data/services'
+import { salon } from '../data/salon'
 import { buildWhatsAppLink, copyToClipboard } from '../utils/whatsapp'
 
 interface InlineBookingProps {
@@ -81,9 +82,9 @@ export default function InlineBooking({ onCopySuccess }: InlineBookingProps) {
                   </svg>
                 </span>
                 <div>
-                  <p className="text-xs text-white/60 uppercase tracking-wider">Salon Landline</p>
-                  <a href="tel:+27113623302" className="font-semibold text-base hover:text-gold transition-colors">
-                    011 362 3302
+                  <p className="text-xs text-white/60 uppercase tracking-wider">Demo Studio Line</p>
+                  <a href={salon.phoneHref} className="font-semibold text-base hover:text-gold transition-colors">
+                    {salon.phoneDisplay}
                   </a>
                 </div>
               </div>
@@ -210,10 +211,10 @@ export default function InlineBooking({ onCopySuccess }: InlineBookingProps) {
                   {link ? 'Open WhatsApp' : 'Send Booking via WhatsApp'}
                 </button>
                 <a
-                  href="tel:+27113623302"
+                  href={salon.phoneHref}
                   className="sm:w-auto bg-stone-100 hover:bg-stone-200 text-charcoal font-semibold py-3.5 px-6 rounded-full transition-all text-sm text-center"
                 >
-                  Call 011 362 3302
+                  Call {salon.phoneDisplay}
                 </a>
               </div>
             </form>

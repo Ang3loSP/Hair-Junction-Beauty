@@ -9,7 +9,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: 0,
     tag: "Salon Interior",
-    title: "Modern Styling Stations at Springsgate",
+    title: "Modern Styling Stations",
     img: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80",
   },
   {
